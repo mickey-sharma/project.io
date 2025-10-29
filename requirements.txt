@@ -1,0 +1,17 @@
+# Django and core dependencies
+Django==5.0.7
+python-dotenv==1.0.1
+django-environ==0.11.2
+
+# Database
+psycopg2-binary==2.9.9
+
+# Static files and media
+Pillow==10.3.0
+whitenoise==6.7.0
+
+# Production server
+gunicorn==22.0.0
+
+# Additional utilities
+python-dateutil==2.9.0
